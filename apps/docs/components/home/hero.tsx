@@ -50,6 +50,11 @@ const SPONSORS = [
     logo: "https://iimydr2b8o.ufs.sh/f/Zqn6AViLMoTtZSdcHpLMoTtqyenU7vkYSxEW4uPQlw3ps6NX",
   },
   {
+    username: "Beste",
+    url: "https://beste.co?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
+    logo: "https://oud.pics/b/beste/logos/beste.svg",
+  },
+  {
     username: "shadcnspace",
     url: "https://shadcnspace.com?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
     logo: "/logos/sponsors/shadcnspace.webp",
@@ -62,11 +67,6 @@ const SPONSORS = [
   {
     username: "Shadcncraft",
     url: "https://shadcncraft.com?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
-  },
-  {
-    username: "Beste",
-    url: "https://beste.co?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
-    logo: "https://oud.pics/b/beste/logos/beste.svg",
   },
 ];
 
