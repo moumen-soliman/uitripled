@@ -137,6 +137,13 @@
       <br />
       <strong><a href="https://shoogle.dev">Shoogle</a></strong>
     </td>
+    <td align="center">
+      <a href="https://beste.co">
+        <img width="70" height="70" alt="Beste" src="https://oud.pics/b/beste/logos/beste.svg" style="border-radius: 100%;" />
+      </a>
+      <br />
+      <strong><a href="https://beste.co">Beste</a></strong>
+    </td>
   </tr>
 </table>
 

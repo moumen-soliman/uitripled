@@ -41,6 +41,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "ts-assets.b-cdn.net",
       },
+      {
+        protocol: "https",
+        hostname: "oud.pics",
+      },
     ],
   },
 };
