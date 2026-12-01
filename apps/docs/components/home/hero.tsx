@@ -63,6 +63,11 @@ const SPONSORS = [
     username: "Shadcncraft",
     url: "https://shadcncraft.com?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
   },
+  {
+    username: "Beste",
+    url: "https://beste.co?utm_source=uitripled&utm_medium=referral&utm_campaign=sponsors",
+    logo: "https://oud.pics/b/beste/logos/beste.svg",
+  },
 ];
 
 export function Hero() {
